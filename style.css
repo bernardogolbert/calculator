@@ -1,6 +1,44 @@
 .container{
     display: flex;
-    border: 1px solid black;
-    flex-direction: column;
-    
+    flex-wrap: wrap;
+    width: 340px;
+    gap: 8px;
+    padding: 16px;
+    border-radius: 8px;
+    background: gray;
+    font-family: 'Roboto';
 }
+
+.numbers,
+.buttons {
+    width: 77px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    cursor: pointer;
+    border-radius: 8%;
+    background: #3a3a3a;
+    color: white;
+    w
+}
+
+.display{
+    width: 100%;
+    background: #1a1a1a;
+    text-align: right;
+    border-radius: 8px;
+    padding: 16px;
+    color: white;
+    font-size: 2rem;
+    font-family: 'Roboto';
+}
+
+#equal{
+    width: 50%;
+}
+
+.buttons{
+    background: #f09f38;    
+}   
