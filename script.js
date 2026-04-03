@@ -1,21 +1,38 @@
-let a = parseInt(prompt("First Number:"));
-let operator = prompt("Operation:");
-let b = parseInt(prompt("Second Number:"));
+let displayValue = '0'
+const display = document.querySelector(".display");
+display.textContent = displayValue;
+const numberButtons = document.querySelectorAll(".numbers");
+numberButtons.forEach(function (button) {
+  button.addEventListener("click", (e) => {
+    if (displayValue === "0") {
+      displayValue = button.textContent;
+      display.textContent = displayValue;
+    } else{ 
+      displayValue += button.textContent;
+      display.textContent = displayValue;
+    }
+  });
+});
+
+
+let a = null;
+let operator = null;
+let b = null;
 
 function add(a, b) {
-  console.log(a + b);
+  return a + b;
 }
 
 function sub(a, b) {
-  console.log(a - b);
+  return a - b;
 }
 
 function multilpy(a, b) {
-  console.log(a * b);
+  return a * b;
 }
 
 function divide(a, b) {
-  console.log(a / b);
+  return a / b;
 }
 
 function operate(a, b, z) {
